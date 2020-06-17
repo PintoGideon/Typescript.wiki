@@ -5,7 +5,7 @@ The global scope can be augmented from modules using a `declare global` declarat
 ```typescript
 declare global{
 interface Array<T>{
-mapToNumbers():numberp[]
+mapToNumbers():number[]
 }
 }
 
